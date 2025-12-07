@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is the ideal diet for weight loss?",
+    "answer": "A calorie-deficit diet with high protein, high fiber, and low sugar helps in healthy weight loss."
+  },
+  {
+    "question": "What is the ideal diet for weight gain?",
+    "answer": "Eat more calories than you burn, including nuts, whole grains, dairy, and protein-rich foods."
+  },
+  {
+    "question": "How many calories should I eat per day?",
+    "answer": "Most adults need 1,600–2,500 calories depending on age, gender, and activity."
+  },
+  {
+    "question": "Is it necessary to count calories?",
+    "answer": "No, but calorie tracking helps control portions and stay consistent."
+  },
+  {
+    "question": "What is a balanced diet?",
+    "answer": "A diet with carbs, protein, healthy fats, fruits, vegetables, and enough water."
+  },
+  {
+    "question": "How much water should I drink daily?",
+    "answer": "2–3 liters per day, more if you sweat."
+  },
+  {
+    "question": "Are supplements necessary?",
+    "answer": "Only if your diet lacks nutrients or a doctor recommends them."
+  },
+  {
+    "question": "Is intermittent fasting effective?",
+    "answer": "Yes for many people, but not recommended for pregnant women or those with medical conditions."
+  },
+  {
+    "question": "What is the best time to eat meals?",
+    "answer": "Eat every 3–4 hours and avoid heavy late-night meals."
+  },
+  {
+    "question": "Are carbs bad?",
+    "answer": "No. Whole carbs are healthy; refined carbs should be limited."
+  },
+  {
+    "question": "Why am I not losing weight even after dieting?",
+    "answer": "Possible reasons include hidden calories, poor sleep, stress, or lack of exercise."
+  },
+  {
+    "question": "How to reduce belly fat?",
+    "answer": "Eat fewer calories, increase protein, reduce sugar, and do strength training."
+  },
+  {
+    "question": "How much protein do I need for fat loss?",
+    "answer": "1.2–1.6 g per kg body weight daily."
+  },
+  {
+    "question": "Can I lose weight without exercise?",
+    "answer": "Yes, but exercise makes fat loss faster and healthier."
+  },
+  {
+    "question": "Why does my weight fluctuate?",
+    "answer": "Due to water retention, salt intake, digestion, and hormones."
+  },
+  {
+    "question": "What diet is best for diabetes?",
+    "answer": "Low sugar, high fiber, controlled carbohydrates, and regular meals."
+  },
+  {
+    "question": "What diet is best for high BP?",
+    "answer": "A low-salt diet with fruits, vegetables, and lean protein (DASH diet)."
+  },
+  {
+    "question": "What should I eat for high cholesterol?",
+    "answer": "High-fiber foods like oats, nuts, fruits, and fewer fried foods."
+  },
+  {
+    "question": "What diet helps with thyroid issues?",
+    "answer": "Balanced protein, iodine, and selenium; avoid excessive soy."
+  },
+  {
+    "question": "What foods reduce inflammation?",
+    "answer": "Turmeric, berries, nuts, olive oil, and green tea."
+  },
+  {
+    "question": "What should I eat before a workout?",
+    "answer": "A small meal with carbs and protein, like oats or a banana with peanut butter."
+  },
+  {
+    "question": "What should I eat after a workout?",
+    "answer": "Protein plus carbs, like eggs, whey protein, chicken, or smoothies."
+  },
+  {
+    "question": "Is whey protein safe?",
+    "answer": "Yes, for most people; it is a milk-based protein supplement."
+  },
+  {
+    "question": "How to gain muscle naturally?",
+    "answer": "Eat high protein, lift weights, and sleep well."
+  },
+  {
+    "question": "How much protein is too much?",
+    "answer": "More than 2.2 g per kg body weight daily may stress kidneys."
+  },
+  {
+    "question": "What should I eat for acidity?",
+    "answer": "Bananas, coconut water, cucumbers; avoid spicy and fried foods."
+  },
+  {
+    "question": "What should I eat for constipation?",
+    "answer": "Fiber-rich foods, fruits, vegetables, and plenty of water."
+  },
+  {
+    "question": "Why do I feel bloated?",
+    "answer": "Eating too fast, heavy meals, or gas-producing foods."
+  },
+  {
+    "question": "How to improve gut health?",
+    "answer": "Eat probiotics, fiber, hydrate well, and avoid junk food."
+  },
+  {
+    "question": "Are probiotics useful?",
+    "answer": "Yes, they improve digestion and immunity."
+  },
+  {
+    "question": "Is keto diet safe?",
+    "answer": "Short-term yes; long-term may cause nutrient deficiencies."
+  },
+  {
+    "question": "Should I follow gluten-free diet?",
+    "answer": "Only if you are gluten intolerant or have celiac disease."
+  },
+  {
+    "question": "Are vegan diets healthy?",
+    "answer": "Yes, if you ensure protein, B12, iron, and omega-3 intake."
+  },
+  {
+    "question": "What is the Mediterranean diet?",
+    "answer": "A diet rich in vegetables, fruits, olive oil, and fish."
+  },
+  {
+    "question": "Is detox dieting helpful?",
+    "answer": "No strong evidence; the body naturally detoxes."
+  },
+  {
+    "question": "How many meals should I eat daily?",
+    "answer": "Three main meals and one or two healthy snacks."
+  },
+  {
+    "question": "Are snacks healthy?",
+    "answer": "Yes, if you choose nuts, fruits, yogurt, or roasted foods."
+  },
+  {
+    "question": "Is eating late at night harmful?",
+    "answer": "Yes, it may cause indigestion and fat gain."
+  },
+  {
+    "question": "How to stop sugar cravings?",
+    "answer": "Eat enough protein, drink water, and avoid long meal gaps."
+  },
+  {
+    "question": "Is tea or coffee harmful?",
+    "answer": "Not in moderation; limit sugar and cream."
+  },
+  {
+    "question": "Do bananas cause weight gain?",
+    "answer": "No, bananas are healthy and do not cause fat gain by themselves."
+  },
+  {
+    "question": "Is brown rice better than white rice?",
+    "answer": "Brown rice has more fiber, but portion size matters more."
+  },
+  {
+    "question": "Should I avoid dairy?",
+    "answer": "Only if lactose intolerant; otherwise dairy is healthy."
+  },
+  {
+    "question": "Are artificial sweeteners safe?",
+    "answer": "Safe in moderate amounts."
+  },
+  {
+    "question": "Is fruit juice healthy?",
+    "answer": "Less healthy than whole fruits because juice has no fiber."
+  },
+  {
+    "question": "What is the best diet for busy professionals?",
+    "answer": "Simple meals like eggs, fruits, nuts, yogurt, oats, salads, and meal-prepped dishes."
+  },
+  {
+    "question": "What should I eat while traveling?",
+    "answer": "Nuts, fruits, protein bars, sandwiches, and water."
+  },
+  {
+    "question": "How to plan meals for a week?",
+    "answer": "Prepare a list, batch-cook protein, and pre-cut vegetables."
+  },
+  {
+    "question": "How to stay consistent with diet?",
+    "answer": "Keep meals simple, track progress, and avoid extreme dieting."
+  },
+  {
+    "question": "How long to see results?",
+    "answer": "Usually 3–6 weeks with proper diet and discipline."
+  }
+]
