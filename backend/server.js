@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 // Base route
 app.get("/", (req, res) => {
-  res.send("Backend is running...");
+  res.send(" Diet FAQ ChatBot Backend is running...");
 });
 app.use("/api/v1/faqs", faqRoutes);
 app.use("/api/v1/query", queryRoutes);

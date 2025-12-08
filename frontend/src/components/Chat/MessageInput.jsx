@@ -1,38 +1,28 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
-export default function MessageInput({ onSend, isTyping }) {
+export default function MessageInput({ onSend, disabled }) {
   const [text, setText] = useState("");
 
-  const handleSend = () => {
-    if (!text.trim() || isTyping) return; // prevent sending during typing
+  const handleSubmit = () => {
+    if (!text.trim() || disabled) return;
     onSend(text);
     setText("");
   };
 
-  const handleKeyDown = (e) => {
-    if (e.key === "Enter" && !isTyping) {
-      handleSend();
-    }
-  };
-
   return (
-    <div className="flex items-center p-4 bg-white border-t">
+    <div className="flex items-center p-4 bg-gray-100 border-t">
       <input
-        type="text"
-        placeholder={isTyping ? "Bot is typing..." : "Ask something..."}
+        className="flex-1 px-4 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-indigo-500 outline-none"
         value={text}
         onChange={(e) => setText(e.target.value)}
-        onKeyDown={handleKeyDown}
-        disabled={isTyping}
-        className={`flex-1 p-3 rounded-lg border outline-none 
-          ${isTyping ? "bg-gray-200 cursor-not-allowed" : "bg-white"}`}
+        placeholder={disabled ? "Bot is typing..." : "Ask something..."}
+        disabled={disabled}
       />
 
       <button
-        onClick={handleSend}
-        disabled={isTyping}
-        className={`ml-3 px-5 py-2 rounded-lg text-white 
-          ${isTyping ? "bg-gray-400 cursor-not-allowed" : "bg-blue-600 hover:bg-blue-700"}`}
+        onClick={handleSubmit}
+        disabled={disabled}
+        className="ml-3 px-5 py-2 bg-indigo-600 text-white rounded-lg shadow disabled:bg-indigo-300"
       >
         Send
       </button>

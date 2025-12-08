@@ -1,12 +1,10 @@
 import { signInWithPopup } from "firebase/auth";
 import { auth, provider } from "../../firebase/firebase";
-
-
+import googleLogo from "../../assets/google-logo.png";
 export default function GoogleLogin() {
-  const login = async () => {
+  const handleLogin = async () => {
     try {
-      const response = await signInWithPopup(auth, provider);
-      console.log(response);
+      await signInWithPopup(auth, provider);
     } catch (err) {
       console.error("Login error:", err);
     }
@@ -14,18 +12,15 @@ export default function GoogleLogin() {
 
   return (
     <button
-      onClick={login}
-      style={{
-        padding: "12px 18px",
-        borderRadius: "8px",
-        background: "#4285F4",
-        color: "white",
-        border: "none",
-        cursor: "pointer",
-        fontSize: "16px"
-      }}
+      onClick={handleLogin}
+      className="flex items-center gap-3 bg-white px-6 py-3 rounded-lg shadow-md hover:shadow-lg border border-gray-200 transition-all"
     >
-      Sign in with Google
+      <img
+        src={googleLogo}
+        className="w-5 h-5"
+        alt="Google logo"
+      />
+      <span className="text-gray-700 font-medium">Sign in with Google</span>
     </button>
   );
 }

@@ -8,10 +8,19 @@ export default function Login() {
   if (user) return <Navigate to="/chat" />;
 
   return (
-    <div className="h-screen flex flex-col items-center justify-center bg-gray-100 px-4">
-      <h1 className="text-3xl font-bold mb-6 text-gray-800">
-        Welcome to Diet Helper Chatbot
+    <div className="h-screen flex flex-col items-center justify-center bg-gray-50 px-4">
+      
+      {/* App Title */}
+      <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+        Welcome to <span className="text-indigo-600">Diet FAQ Chatbot</span>
       </h1>
+
+      {/* Subtext */}
+      <p className="text-gray-500 mb-8 text-center max-w-md">
+        Your personalized nutrition & wellness assistant powered by AI.
+      </p>
+
+      {/* Login Button */}
       <GoogleLogin />
     </div>
   );
