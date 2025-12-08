@@ -8,14 +8,10 @@ export default function Login() {
   if (user) return <Navigate to="/chat" />;
 
   return (
-    <div style={{
-      height: "100vh",
-      display: "flex",
-      flexDirection: "column",
-      justifyContent: "center",
-      alignItems: "center"
-    }}>
-      <h1>Welcome to Diet Helper Chatbot</h1>
+    <div className="h-screen flex flex-col items-center justify-center bg-gray-100 px-4">
+      <h1 className="text-3xl font-bold mb-6 text-gray-800">
+        Welcome to Diet Helper Chatbot
+      </h1>
       <GoogleLogin />
     </div>
   );

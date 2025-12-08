@@ -1,11 +1,11 @@
 // src/api/v1/routes/query.routes.js
-
 import express from "express";
 import Faq from "../../../models/Faq.js";
 import { similarityScore } from "../../../utils/similarity.js";
 import { verifyAuth } from "../../../middleware/auth.middleware.js";
 import ai from "../../../config/gemini.js";   // Imported Gemini instance
-
+import dotenv from "dotenv";
+dotenv.config();
 const router = express.Router();
 console.log("inside query routes");
 router.post("/", verifyAuth, async (req, res) => {

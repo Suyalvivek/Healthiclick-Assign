@@ -4,26 +4,13 @@ import { auth } from "../../firebase/firebase";
 
 export default function LogoutButton() {
   const handleLogout = async () => {
-    try {
-      await signOut(auth);
-      console.log("User logged out");
-    } catch (error) {
-      console.error("Logout error:", error);
-    }
+    await signOut(auth);
   };
 
   return (
     <button
       onClick={handleLogout}
-      style={{
-        background: "#ef4444",
-        color: "white",
-        padding: "10px 16px",
-        borderRadius: "8px",
-        border: "none",
-        cursor: "pointer",
-        fontWeight: "bold",
-      }}
+      className="bg-red-500 px-4 py-2 rounded-lg text-white hover:bg-red-600 transition"
     >
       Logout
     </button>
