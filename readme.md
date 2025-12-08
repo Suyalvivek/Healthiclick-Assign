@@ -46,6 +46,7 @@ Users can log in using Google, ask diet questions, and get AI-powered answers re
 |---------|-----|
 | **Frontend** (Vercel) | [https://healthiclick-assign.vercel.app/](https://healthiclick-assign.vercel.app/) |
 | **Backend** (Render) | [https://healthiclick-assign.onrender.com/](https://healthiclick-assign.onrender.com/) |
+| **Youtube** (Render) | [https://www.youtube.com/watch?v=9Obs-Ud8KuI](https://www.youtube.com/watch?v=9Obs-Ud8KuI) |
 
 ---
 
