@@ -3,6 +3,8 @@ import cors from "cors";
 import { connectDB } from "./config/db.js";
 import faqRoutes from "./api/v1/routes/faq.routes.js";
 import queryRoutes from "./api/v1/routes/query.routes.js";
+import dotenv from "dotenv";
+dotenv.config();
 connectDB();
 const app = express();
 // Middlewares
